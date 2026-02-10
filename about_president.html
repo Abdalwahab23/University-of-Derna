@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="president_page_title">President of University - University of Zakho</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo-area">
+                <img src="images/logo.jfif" alt="University Logo" class="logo-img"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                <div class="logo-placeholder"
+                    style="display:none; width:80px; height:80px; background:var(--gold-color); border-radius:50%; align-items:center; justify-content:center; color:#fff; font-weight:bold;">
+                    Logo</div>
+                <div class="college-info">
+                    <h1 data-i18n="uni_name">University of dernah</h1>
+                    <p data-i18n="college_name">University</p>
+                </div>
+            </div>
+
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="active" data-i18n="nav_about">About University</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="about_president.html" data-i18n="nav_president">President & Overview</a></li>
+                            <li><a href="about_facts.html" data-i18n="nav_facts">Facts & Figures</a></li>
+                            <li><a href="about_mission.html" data-i18n="nav_mission">Mission & Vision</a></li>
+                            <li><a href="about_history.html" data-i18n="nav_history">University History</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#" data-i18n="nav_admission">Admission & Registration</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="admission_requirements.html" data-i18n="nav_adm_req">Admission Requirements</a>
+                            </li>
+                            <li><a href="admission_procedures.html" data-i18n="nav_adm_proc">Admission Procedures</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#" data-i18n="nav_colleges">Sections</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="college_science.html" data-i18n="college_science">College of Science</a></li>
+                            <li><a href="college_eng.html" data-i18n="college_eng">College of Engineering</a></li>
+                            <li><a href="college_med.html" data-i18n="college_med">College of Medicine</a></li>
+                            <li><a href="college_law.html" data-i18n="college_law">College of Law</a></li>
+                            <li><a href="college_arts.html" data-i18n="college_arts">College of Arts</a></li>
+                            <li><a href="college_edu.html" data-i18n="college_edu">College of Education</a></li>
+                            <li><a href="college_econ.html" data-i18n="college_econ">College of Economics</a></li>
+                            <li><a href="college_agri.html" data-i18n="college_agri">College of Agriculture</a></li>
+                            <li><a href="college_pharm.html" data-i18n="college_pharm">College of Pharmacy</a></li>
+                            <li><a href="college_nurs.html" data-i18n="college_nurs">College of Nursing</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="index.html#staff" data-i18n="nav_staff">University Leadership</a></li>
+                    <li><a href="index.html#contact" data-i18n="nav_contact">Contact Us</a></li>
+                    <li><a href="#" id="lang-switcher" class="lang-btn">English</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero-section" style="height: 40vh;">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h2 data-i18n="president_hero_title">President of the University</h2>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="section">
+        <div class="container">
+            <!-- 1. President Word -->
+            <div class="president-header">
+                <div class="president-img-wrapper">
+                    <!-- Placeholder until real image -->
+                    <div class="president-img-large"
+                        style="background:#ddd; display:flex; align-items:center; justify-content:center; color:#777; font-size:4rem; width: 100%;">
+                        <img src="images/TH.jfif" alt="">
+                    </div>
+                </div>
+                <div class="president-info">
+                    <h2 data-i18n="president_name">د. ناصر عياد</h2>
+                    <h4 data-i18n="president_title">رئيس الجامعة</h4>
+                    <p data-i18n="president_intro">نقود مؤسستنا نحو مستقبل أكثر إشراقاً من التميز الأكاديمي والابتكار.
+                    </p>
+                </div>
+            </div>
+
+            <hr style="border:0; border-top:1px solid #eee; margin: 40px 0;">
+
+            <!-- 2. Vision (Short) -->
+            <div style="margin-bottom: 40px;">
+                <h3 class="section-title" data-i18n="vision_title">Our Vision</h3>
+                <p data-i18n="vision_text"
+                    style="font-size:1.1rem; line-height:1.8; text-align:center; max-width:800px; margin:0 auto;">
+                    To be a leading institution in higher education and scientific research, recognized locally and
+                    internationally for academic excellence.
+                </p>
+            </div>
+
+            <!-- 3. Goals (Short) -->
+            <div style="margin-bottom: 40px;">
+                <h3 class="section-title" data-i18n="goals_title">Our Goals</h3>
+                <ul class="goals-list" style="max-width:800px; margin:0 auto; font-size:1.1rem; padding:0 20px;">
+                    <li data-i18n="goal_1">Enhancing academic quality.</li>
+                    <li data-i18n="goal_2">Supporting scientific research.</li>
+                    <li data-i18n="goal_3">Serving the local community.</li>
+                </ul>
+            </div>
+
+            <!-- 4. Message -->
+            <div style="margin-bottom: 40px; background: var(--light-bg); padding:40px; border-radius:10px;">
+                <h3 class="section-title" data-i18n="message_title">President's Message</h3>
+                <p data-i18n="message_text" style="font-size:1.05rem; text-align:justify;">
+                    Welcome to the University of Zakho. We are committed to providing the best educational environment
+                    for our students. Our goal is to graduate a generation capable of facing future challenges and
+                    contributing to the development of society. We strive constantly to develop our curricula and
+                    provide the latest technologies to support the educational process.
+                </p>
+            </div>
+
+            <!-- 5. Facts (Summary) -->
+            <div class="facts-section" style="border-radius:10px;">
+                <div class="container">
+                    <div class="facts-grid">
+                        <div class="fact-item">
+                            <span class="fact-number" data-count="300">300+</span>
+                            <span class="fact-label" data-i18n="fact_pubs">Scientific Publications</span>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-number" data-count="791">791</span>
+                            <span class="fact-label" data-i18n="uni_fact_staff">Faculty Members</span>
+                        </div>
+                        <!-- Removed + from Graduates/Students per previous user request, applies here too? 
+                     User said "modify the main page... below it are facts". 
+                     I'll stick to the standard + for now or what was in index before. 
+                     Previous index had "5000" and "8000" without +. I will use that. -->
+                        <div class="fact-item">
+                            <span class="fact-number" data-count="2387">2387</span>
+                            <span class="fact-label" data-i18n="uni_fact_grads">Graduates</span>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-number" data-count="7452">7452</span>
+                            <span class="fact-label" data-i18n="uni_fact_students">Students</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h5 data-i18n="footer_info">Information</h5>
+                <ul>
+                    <li><span data-i18n="footer_founded">Founded: 2010</span></li>
+                    <li><span data-i18n="footer_depts_count">Colleges: 10</span></li>
+                    <li><span data-i18n="footer_location">Location: Zakho</span></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5 data-i18n="footer_contact">Contact Us</h5>
+                <ul class="contact-list">
+                    <li><i class="fas fa-phone"></i> <span dir="ltr">+964 123 456 7890</span></li>
+                    <li><i class="fas fa-envelope"></i> info@uoz.edu.ly</li>
+                    <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer_address">Main Campus, Zakho</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5 data-i18n="footer_follow">Follow Us</h5>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span data-i18n="footer_rights">2026 University of Zakho. All Rights Reserved.</span></p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

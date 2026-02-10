@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="college_law_title">College of Law - University of Zakho</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo-area">
+                <img id="imgLogo" src="images/logos/467256982_970008615144514_6616877585698999892_n.jpg"
+                    alt="University Logo" class="logo-img"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                <div class="logo-placeholder"
+                    style="display:none; width:80px; height:80px; background:var(--gold-color); border-radius:50%; align-items:center; justify-content:center; color:#fff; font-weight:bold;">
+                    Logo</div>
+                <div class="college-info">
+                    <h1 data-i18n="uni_name">University of Zakho</h1>
+                    <p data-i18n="college_law">College of Law</p>
+                </div>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle Menu"><i class="fas fa-bars"></i></button>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li><a href="college_law.html" class="active" data-i18n="nav_college_law">College</a></li>
+                    <li class="dropdown">
+                        <a href="#about_college" data-i18n="nav_about_college">About College</a>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#departments" data-i18n="nav_colleges_sections">Sections</a>
+                    </li>
+                    <li><a href="#staff" data-i18n="nav_staff_college">Academic Staff</a></li>
+                    <li><a href="#contact" data-i18n="nav_contact">Contact Us</a></li>
+                    <li><a href="#" id="lang-switcher" class="lang-btn">عربي</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-section" style="height: 50vh;">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h2 data-i18n="college_law">College of Law</h2>
+            <p data-i18n="college_subtitle">Excellence in Science and Research</p>
+        </div>
+    </section>
+
+    <!-- 1. Information -->
+    <section class="section">
+        <div class="container">
+            <h3 id="about_college" class="section-title" data-i18n="about_college_title">About The College</h3>
+            <p data-i18n="about_college_desc_law"
+                style="text-align:center; max-width:800px; margin:0 auto; color:#555;">
+                The College of Science is dedicated to fostering scientific inquiry and discovery. We offer rigourous
+                programs in biology, chemistry, physics, computer science, and mathematics.
+            </p>
+            <div style="text-align:center; margin-top:15px;">
+                <button class="btn-details" data-modal-title-key="about_college_title"
+                    data-modal-text-key="about_college_desc_law" data-i18n="read_more">Read More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Facts -->
+    <section class="section facts-section">
+        <div class="container">
+            <div class="facts-grid">
+                <div class="fact-item">
+                    <div class="fact-index" style="font-size: 1.5rem; font-weight: bold; color: var(--primary-color); margin-bottom: 10px;">1</div>
+                    <span class="fact-number" data-count="150">150+</span>
+                    <span class="fact-label" data-i18n="fact_pubs">Scientific Publications</span>
+                </div>
+                <div class="fact-item">
+                    <div class="fact-index" style="font-size: 1.5rem; font-weight: bold; color: var(--primary-color); margin-bottom: 10px;">2</div>
+                    <span class="fact-number" data-count="80">80</span>
+                    <span class="fact-label" data-i18n="fact_staff">Faculty Members</span>
+                </div>
+                <div class="fact-item">
+                    <div class="fact-index" style="font-size: 1.5rem; font-weight: bold; color: var(--primary-color); margin-bottom: 10px;">3</div>
+                    <span class="fact-number" data-count="3000">3000+</span>
+                    <span class="fact-label" data-i18n="fact_grads">Graduates</span>
+                </div>
+                <div class="fact-item">
+                    <div class="fact-index" style="font-size: 1.5rem; font-weight: bold; color: var(--primary-color); margin-bottom: 10px;">4</div>
+                    <span class="fact-number" data-count="2500">2500+</span>
+                    <span class="fact-label" data-i18n="fact_students">Students</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departments -->
+    <section id="departments" class="section departments-section">
+        <div class="container">
+            <h3 class="section-title" data-i18n="college_depts_title">Departments</h3>
+            <div class="departments-grid">
+                <a href="dept_law_public.html" class="dept-card">
+                    <div class="dept-icon"><i class="fas fa-gavel"></i></div>
+                    <h4 data-i18n="dept_pub_law">Public Law</h4>
+                </a>
+                <a href="dept_law_private.html" class="dept-card">
+                    <div class="dept-icon"><i class="fas fa-scale-balanced"></i></div>
+                    <h4 data-i18n="dept_priv_law">Private Law</h4>
+                </a>
+                <a href="dept_law_criminal.html" class="dept-card">
+                    <div class="dept-icon"><i class="fas fa-handcuffs"></i></div>
+                    <h4 data-i18n="dept_crim_law">Criminal Law</h4>
+                </a>
+                <a href="dept_law_sharia.html" class="dept-card">
+                    <div class="dept-icon"><i class="fas fa-book-quran"></i></div>
+                    <h4 data-i18n="dept_sharia">Islamic Sharia</h4>
+                </a>
+                <a href="dept_law_intl.html" class="dept-card">
+                    <div class="dept-icon"><i class="fas fa-globe"></i></div>
+                    <h4 data-i18n="dept_intl_law">Public International Law</h4>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- 3. Staff -->
+
+    <!-- Study Programs -->
+    <section class="section" style="background-color: var(--light-bg);">
+        <div class="container">
+            <h3 class="section-title" data-i18n="study_programs_title">Study Programs</h3>
+            <div class="study-programs-content"
+                style="text-align: center; display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-top: 30px;">
+                <a href="pdf/kanon.pdf" class="btn"
+                    style="background-color: var(--primary-color); color: white; padding: 15px 30px; border-radius: 5px; text-decoration: none; font-weight: bold; font-size: 1.1em; display: inline-flex; align-items: center; gap: 10px;">
+                    <i class="fas fa-book-open"></i> <span data-i18n="study_materials">Study Materials</span>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=100064061532401" target="_blank" class="btn"
+                    style="background-color: #3b5998; color: white; padding: 15px 30px; border-radius: 5px; text-decoration: none; font-weight: bold; font-size: 1.1em; display: inline-flex; align-items: center; gap: 10px;">
+                    <i class="fab fa-facebook-f"></i> <span data-i18n="facebook_page">Facebook Page</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="staff" class="section faculty-section" style="background-color: var(--light-bg);">
+        <div class="container">
+            <h3 class="section-title" data-i18n="college_faculty_title">College Staff</h3>
+            <div class="faculty-grid">
+                <div class="faculty-card">
+                    <div class="faculty-img">
+                        <div
+                            style="background:#eee; width:100px; height:100px; border-radius:50%; margin:0 auto; display:flex; align-items:center; justify-content:center; color:#777;">
+                            <i class="fas fa-user fa-2x"></i>
+                        </div>
+                    </div>
+                    <div class="faculty-info">
+                        <h4 data-i18n="staff_dean_science">Dr. Naji Al-Mansouri</h4><span class="role"
+                            data-i18n="staff_role_dean">Dean</span>
+                    </div>
+                    <button class="btn-details" data-modal-title-key="staff_dean_science"
+                        data-modal-text="Biography details..." data-i18n="read_more">Read More</button>
+                </div>
+                <div class="faculty-card">
+                    <div class="faculty-img">
+                        <div
+                            style="background:#eee; width:100px; height:100px; border-radius:50%; margin:0 auto; display:flex; align-items:center; justify-content:center; color:#777;">
+                            <i class="fas fa-user fa-2x"></i>
+                        </div>
+                    </div>
+                    <div class="faculty-info">
+                        <h4 data-i18n="staff_vice_dean">Dr. Ahmed Ali</h4><span class="role"
+                            data-i18n="staff_role_vice">Vice Dean</span>
+                    </div>
+                    <button class="btn-details" data-modal-title-key="staff_vice_dean"
+                        data-modal-text="Biography details..." data-i18n="read_more">Read More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section gallery-section">
+        <div class="container">
+            <h3 class="section-title" data-i18n="college_gallery_title">College Gallery</h3>
+            <div class="gallery-grid"
+                style="display:grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap:20px;">
+                <div class="gallery-item" style="height: 200px; border-radius: 10px; overflow: hidden;"><img
+                        style="object-fit: cover; width: 100%; height: 100%;"
+                        src="images/kanon/497502519_1106610248151016_1772710965057169951_n.jpg" alt="" srcset=""></div>
+                <div class="gallery-item" style="height: 200px; border-radius: 10px; overflow: hidden;"><img
+                        style="object-fit: cover; width: 100%; height: 100%;"
+                        src="images/kanon/602961023_1294330449378994_8729529958945367851_n.jpg" alt="" srcset=""></div>
+            </div>
+    </section>
+    <footer id="contact" class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h5 data-i18n="footer_info">Information</h5>
+                <ul>
+                    <li><span data-i18n="footer_founded">Founded: 2010</span></li>
+                    <li><span data-i18n="footer_depts_count">Number of Colleges: 10</span></li>
+                    <li><span data-i18n="footer_location">Location: Zakho, Kurdistan Region</span></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5 data-i18n="footer_contact">Contact Us</h5>
+                <ul class="contact-list">
+                    <li><i class="fas fa-phone"></i> <span dir="ltr">+964 123 456 7890</span></li>
+                    <li><i class="fas fa-envelope"></i> info@uoz.edu.ly</li>
+                    <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer_address">Main Campus, Zakho</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5 data-i18n="footer_follow">Follow Us</h5>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span data-i18n="footer_rights">2026 University of Zakho. All Rights Reserved.</span></p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

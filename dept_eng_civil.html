@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="dept_civil">Civil Engineering - University of Zakho</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo-area">
+                <img id="imgLogo" src="images/272777645_117448994154277_8987619843387220648_n.jpg" alt="University Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                <div class="logo-placeholder" style="display:none; width:80px; height:80px; background:var(--gold-color); border-radius:50%; align-items:center; justify-content:center; color:#fff; font-weight:bold;">Logo</div>
+                <div class="college-info">
+                    <h1 data-i18n="uni_name">University of Zakho</h1>
+                    <p data-i18n="dept_civil">Civil Engineering</p>
+                </div>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle Menu"><i class="fas fa-bars"></i></button>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li><a href="college_eng.html" data-i18n="college_eng">College of Engineering</a></li>
+                    <li><a href="materials.html" class="btn btn-primary" data-i18n="download_materials">Download materials</a></li>
+                    <li><a href="#" id="lang-switcher" class="lang-btn">عربي</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-section" style="height: 50vh;">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h2 data-i18n="dept_civil">Civil Engineering</h2>
+            <p data-i18n="dept_subtitle">Innovating the Future</p>
+        </div>
+    </section>
+
+    <!-- 1. About Department -->
+    <section class="section">
+        <div class="container">
+            <h3 class="section-title" data-i18n="about_dept_title">About The Department</h3>
+            <p data-i18n="dept_def_desc" style="text-align:center; max-width:800px; margin:0 auto; color:#555;">
+                This department is dedicated to excellence in teaching and research.
+            </p>
+            <div style="text-align:center; margin-top:15px;">
+                <button class="btn-details" data-modal-title-key="about_dept_title" data-modal-text-key="dept_def_desc" data-i18n="read_more">Read More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Facts Section -->
+    <section class="section facts-section">
+        <div class="container">
+            <div class="facts-grid">
+                <div class="fact-item">
+                    <div class="fact-index" style="font-size: 1.5rem; font-weight: bold; color: var(--primary-color); margin-bottom: 10px;">1</div>
+                    <span class="fact-number" data-count="20">20+</span>
+                    <span class="fact-label" data-i18n="fact_pubs">Scientific Publications</span>
+                </div>
+                <div class="fact-item">
+                    <div class="fact-index" style="font-size: 1.5rem; font-weight: bold; color: var(--primary-color); margin-bottom: 10px;">2</div>
+                    <span class="fact-number" data-count="15">15</span>
+                    <span class="fact-label" data-i18n="fact_staff">Faculty Members</span>
+                </div>
+                <div class="fact-item">
+                    <div class="fact-index" style="font-size: 1.5rem; font-weight: bold; color: var(--primary-color); margin-bottom: 10px;">3</div>
+                    <span class="fact-number" data-count="400">400+</span>
+                    <span class="fact-label" data-i18n="fact_grads">Graduates</span>
+                </div>
+                <div class="fact-item">
+                    <div class="fact-index" style="font-size: 1.5rem; font-weight: bold; color: var(--primary-color); margin-bottom: 10px;">4</div>
+                    <span class="fact-number" data-count="350">350+</span>
+                    <span class="fact-label" data-i18n="fact_students">Students</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Vision, Mission, Goals, Admission -->
+    <section class="section" style="background-color: var(--light-bg);">
+        <div class="container">
+            <div class="vtg-grid"> <!-- Reusing VTG Grid or creating similar -->
+                <div class="vtg-card">
+                    <div class="vtg-icon"><i class="fas fa-eye"></i></div>
+                    <h4 data-i18n="vision_title">Vision</h4>
+                    <p data-i18n="dept_def_vision">To be a leader in the field.</p>
+                    <button class="btn-details" data-modal-title-key="vision_title" data-modal-text-key="dept_def_vision" data-i18n="read_more">Read More</button>
+                </div>
+                <div class="vtg-card">
+                    <div class="vtg-icon"><i class="fas fa-bullseye"></i></div>
+                    <h4 data-i18n="mission_title">Mission</h4>
+                    <p data-i18n="dept_def_mission">To provide high-quality education...</p>
+                    <button class="btn-details" data-modal-title-key="mission_title" data-modal-text-key="dept_def_mission" data-i18n="read_more">Read More</button>
+                </div>
+                 <div class="vtg-card">
+                    <div class="vtg-icon"><i class="fas fa-list-ul"></i></div>
+                    <h4 data-i18n="goals_title">Goals</h4>
+                    <p data-i18n="dept_def_goals" style="white-space: pre-line;">1. Excellence...</p>
+                    <button class="btn-details" data-modal-title-key="goals_title" data-modal-text-key="dept_def_goals" data-i18n="read_more">Read More</button>
+                </div>
+                 <div class="vtg-card">
+                    <div class="vtg-icon"><i class="fas fa-user-check"></i></div>
+                    <h4 data-i18n="admission_title">Admission</h4>
+                    <p data-i18n="dept_def_admission">High school diploma...</p>
+                    <button class="btn-details" data-modal-title-key="admission_title" data-modal-text-key="dept_def_admission" data-i18n="read_more">Read More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Study Plan -->
+    
+
+    <!-- 5. Gallery -->
+    <section class="section gallery-section" style="background-color: var(--light-bg);">
+        <div class="container">
+            <h3 class="section-title" data-i18n="gallery_title">Photo Gallery</h3>
+            <div class="gallery-grid" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap:20px;">
+                <div class="gallery-item" style="height:200px; background:#ddd; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#999;"><i class="fas fa-image fa-2x"></i></div>
+                <div class="gallery-item" style="height:200px; background:#ddd; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#999;"><i class="fas fa-image fa-2x"></i></div>
+                <div class="gallery-item" style="height:200px; background:#ddd; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#999;"><i class="fas fa-image fa-2x"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+             <div class="footer-col">
+                <h5 data-i18n="footer_info">Information</h5>
+                <ul>
+                    <li><span data-i18n="footer_founded">Founded: 2010</span></li>
+                    <li><span data-i18n="footer_location">Location: Zakho, Kurdistan Region</span></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5 data-i18n="footer_contact">Contact Us</h5>
+                <ul class="contact-list">
+                    <li><i class="fas fa-phone"></i> <span dir="ltr">+964 123 456 7890</span></li>
+                    <li><i class="fas fa-envelope"></i> info@uoz.edu.ly</li>
+                </ul>
+            </div>
+             <div class="footer-col">
+                <h5 data-i18n="footer_follow">Follow Us</h5>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom"><p>&copy; <span data-i18n="footer_rights">2026 University of Zakho. All Rights Reserved.</span></p></div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
